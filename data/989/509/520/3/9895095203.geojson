@@ -1,0 +1,76 @@
+{
+  "id": 9895095203,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"-19.37757,64.34738,-19.37757,64.34738",
+    "geom:latitude":64.34738,
+    "geom:longitude":-19.37757,
+    "iso:country":"IS",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 3345276 (Skei\u00f0a- og Gn\u00fapverjahreppur): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/3345276"
+        },
+        {
+            "citation":"GeoNames division 3345276 (Skei\u00f0a- og Gn\u00fapverjahreppur): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/3345276"
+        },
+        {
+            "citation":"GeoNames division 3345276 (Skei\u00f0a- og Gn\u00fapverjahreppur): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3345276"
+        },
+        {
+            "citation":"GeoNames division 3345276 (Skei\u00f0a- og Gn\u00fapverjahreppur): a level 2 division under GeoNames division 3337406 (Su\u00f0urland).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/3345276"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Skei\u00f0a- og Gn\u00fapverjahreppur"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633249,
+        85672519,
+        102191581
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":3345276
+    },
+    "wof:country":"IS",
+    "wof:geomhash":"9640410edb077b974e73738c2fc838d3",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633249,
+            "localadmin_id":9895095203,
+            "region_id":85672519
+        }
+    ],
+    "wof:id":9895095203,
+    "wof:lastmodified":1795896566,
+    "wof:name":"Skei\u00f0a- og Gn\u00fapverjahreppur",
+    "wof:parent_id":85672519,
+    "wof:placetype":"localadmin",
+    "wof:repo":"whosonfirst-data-admin-is",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    -19.37757,
+    64.34738,
+    -19.37757,
+    64.34738
+],
+  "geometry": {"coordinates":[-19.37757,64.34738],"type":"Point"}
+}

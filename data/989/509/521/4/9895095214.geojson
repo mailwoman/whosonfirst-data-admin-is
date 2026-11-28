@@ -1,0 +1,76 @@
+{
+  "id": 9895095214,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"-15.18969,66.05186,-15.18969,66.05186",
+    "geom:latitude":66.05186,
+    "geom:longitude":-15.18969,
+    "iso:country":"IS",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 9192036 (Langanesbygg\u00f0): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/9192036"
+        },
+        {
+            "citation":"GeoNames division 9192036 (Langanesbygg\u00f0): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/9192036"
+        },
+        {
+            "citation":"GeoNames division 9192036 (Langanesbygg\u00f0): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/9192036"
+        },
+        {
+            "citation":"GeoNames division 9192036 (Langanesbygg\u00f0): a level 2 division under GeoNames division 3337404 (Nor\u00f0urland Eystra).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9192036"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Langanesbygg\u00f0"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633249,
+        85672511,
+        102191581
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":9192036
+    },
+    "wof:country":"IS",
+    "wof:geomhash":"b68cf84e870e6c54db9a082f24f5f06f",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633249,
+            "localadmin_id":9895095214,
+            "region_id":85672511
+        }
+    ],
+    "wof:id":9895095214,
+    "wof:lastmodified":1795896566,
+    "wof:name":"Langanesbygg\u00f0",
+    "wof:parent_id":85672511,
+    "wof:placetype":"localadmin",
+    "wof:repo":"whosonfirst-data-admin-is",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    -15.18969,
+    66.05186,
+    -15.18969,
+    66.05186
+],
+  "geometry": {"coordinates":[-15.18969,66.05186],"type":"Point"}
+}

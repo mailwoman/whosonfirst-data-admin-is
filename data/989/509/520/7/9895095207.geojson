@@ -1,0 +1,76 @@
+{
+  "id": 9895095207,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"-22.33324,65.6099,-22.33324,65.6099",
+    "geom:latitude":65.6099,
+    "geom:longitude":-22.33324,
+    "iso:country":"IS",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 3413878 (Reykh\u00f3lahreppur): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/3413878"
+        },
+        {
+            "citation":"GeoNames division 3413878 (Reykh\u00f3lahreppur): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/3413878"
+        },
+        {
+            "citation":"GeoNames division 3413878 (Reykh\u00f3lahreppur): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3413878"
+        },
+        {
+            "citation":"GeoNames division 3413878 (Reykh\u00f3lahreppur): a level 2 division under GeoNames division 3426185 (Vestfir\u00f0ir).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/3413878"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Reykh\u00f3lahreppur"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633249,
+        85672497,
+        102191581
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":3413878
+    },
+    "wof:country":"IS",
+    "wof:geomhash":"c76e471ee8187eebd8c41c1104a2b6c1",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633249,
+            "localadmin_id":9895095207,
+            "region_id":85672497
+        }
+    ],
+    "wof:id":9895095207,
+    "wof:lastmodified":1795896566,
+    "wof:name":"Reykh\u00f3lahreppur",
+    "wof:parent_id":85672497,
+    "wof:placetype":"localadmin",
+    "wof:repo":"whosonfirst-data-admin-is",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    -22.33324,
+    65.6099,
+    -22.33324,
+    65.6099
+],
+  "geometry": {"coordinates":[-22.33324,65.6099],"type":"Point"}
+}

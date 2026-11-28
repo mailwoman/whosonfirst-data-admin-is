@@ -1,0 +1,76 @@
+{
+  "id": 9895095205,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"-21.5,64.51667,-21.5,64.51667",
+    "geom:latitude":64.51667,
+    "geom:longitude":-21.5,
+    "iso:country":"IS",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 3413282 (Skorradalshreppur): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/3413282"
+        },
+        {
+            "citation":"GeoNames division 3413282 (Skorradalshreppur): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/3413282"
+        },
+        {
+            "citation":"GeoNames division 3413282 (Skorradalshreppur): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3413282"
+        },
+        {
+            "citation":"GeoNames division 3413282 (Skorradalshreppur): a level 2 division under GeoNames division 3426184 (Vesturland).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/3413282"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Skorradalshreppur"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633249,
+        85672529,
+        102191581
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":3413282
+    },
+    "wof:country":"IS",
+    "wof:geomhash":"7f8457ab579e8ee5252d5e45e8978602",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633249,
+            "localadmin_id":9895095205,
+            "region_id":85672529
+        }
+    ],
+    "wof:id":9895095205,
+    "wof:lastmodified":1795896566,
+    "wof:name":"Skorradalshreppur",
+    "wof:parent_id":85672529,
+    "wof:placetype":"localadmin",
+    "wof:repo":"whosonfirst-data-admin-is",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    -21.5,
+    64.51667,
+    -21.5,
+    64.51667
+],
+  "geometry": {"coordinates":[-21.5,64.51667],"type":"Point"}
+}

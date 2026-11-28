@@ -1,0 +1,76 @@
+{
+  "id": 9895095204,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"-23.88333,65.61667,-23.88333,65.61667",
+    "geom:latitude":65.61667,
+    "geom:longitude":-23.88333,
+    "iso:country":"IS",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 3412697 (T\u00e1lknafjar\u00f0arhreppur): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/3412697"
+        },
+        {
+            "citation":"GeoNames division 3412697 (T\u00e1lknafjar\u00f0arhreppur): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/3412697"
+        },
+        {
+            "citation":"GeoNames division 3412697 (T\u00e1lknafjar\u00f0arhreppur): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3412697"
+        },
+        {
+            "citation":"GeoNames division 3412697 (T\u00e1lknafjar\u00f0arhreppur): a level 2 division under GeoNames division 3426185 (Vestfir\u00f0ir).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/3412697"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "T\u00e1lknafjar\u00f0arhreppur"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633249,
+        85672497,
+        102191581
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":3412697
+    },
+    "wof:country":"IS",
+    "wof:geomhash":"632e7b8fd5fc395b8bcd046f4753d12c",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633249,
+            "localadmin_id":9895095204,
+            "region_id":85672497
+        }
+    ],
+    "wof:id":9895095204,
+    "wof:lastmodified":1795896566,
+    "wof:name":"T\u00e1lknafjar\u00f0arhreppur",
+    "wof:parent_id":85672497,
+    "wof:placetype":"localadmin",
+    "wof:repo":"whosonfirst-data-admin-is",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    -23.88333,
+    65.61667,
+    -23.88333,
+    65.61667
+],
+  "geometry": {"coordinates":[-23.88333,65.61667],"type":"Point"}
+}

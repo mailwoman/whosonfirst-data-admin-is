@@ -1,0 +1,76 @@
+{
+  "id": 9895095196,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"-17.2,66.11667,-17.2,66.11667",
+    "geom:latitude":66.11667,
+    "geom:longitude":-17.2,
+    "iso:country":"IS",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 2625781 (Tj\u00f6rneshreppur): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/2625781"
+        },
+        {
+            "citation":"GeoNames division 2625781 (Tj\u00f6rneshreppur): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/2625781"
+        },
+        {
+            "citation":"GeoNames division 2625781 (Tj\u00f6rneshreppur): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2625781"
+        },
+        {
+            "citation":"GeoNames division 2625781 (Tj\u00f6rneshreppur): a level 2 division under GeoNames division 3337404 (Nor\u00f0urland Eystra).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/2625781"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Tj\u00f6rneshreppur"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633249,
+        85672511,
+        102191581
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":2625781
+    },
+    "wof:country":"IS",
+    "wof:geomhash":"0d3059f4b0c16fd18dad549b2df3ae93",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633249,
+            "localadmin_id":9895095196,
+            "region_id":85672511
+        }
+    ],
+    "wof:id":9895095196,
+    "wof:lastmodified":1795896566,
+    "wof:name":"Tj\u00f6rneshreppur",
+    "wof:parent_id":85672511,
+    "wof:placetype":"localadmin",
+    "wof:repo":"whosonfirst-data-admin-is",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    -17.2,
+    66.11667,
+    -17.2,
+    66.11667
+],
+  "geometry": {"coordinates":[-17.2,66.11667],"type":"Point"}
+}

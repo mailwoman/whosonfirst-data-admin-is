@@ -1,0 +1,76 @@
+{
+  "id": 9895095197,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"-18.03513,65.74138,-18.03513,65.74138",
+    "geom:latitude":65.74138,
+    "geom:longitude":-18.03513,
+    "iso:country":"IS",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 2626312 (Svalbar\u00f0sstrandarhreppur): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/2626312"
+        },
+        {
+            "citation":"GeoNames division 2626312 (Svalbar\u00f0sstrandarhreppur): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/2626312"
+        },
+        {
+            "citation":"GeoNames division 2626312 (Svalbar\u00f0sstrandarhreppur): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2626312"
+        },
+        {
+            "citation":"GeoNames division 2626312 (Svalbar\u00f0sstrandarhreppur): a level 2 division under GeoNames division 3337404 (Nor\u00f0urland Eystra).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/2626312"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Svalbar\u00f0sstrandarhreppur"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633249,
+        85672511,
+        102191581
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":2626312
+    },
+    "wof:country":"IS",
+    "wof:geomhash":"5f4f36f67de7427213ffc15c7ca14794",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633249,
+            "localadmin_id":9895095197,
+            "region_id":85672511
+        }
+    ],
+    "wof:id":9895095197,
+    "wof:lastmodified":1795896566,
+    "wof:name":"Svalbar\u00f0sstrandarhreppur",
+    "wof:parent_id":85672511,
+    "wof:placetype":"localadmin",
+    "wof:repo":"whosonfirst-data-admin-is",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    -18.03513,
+    65.74138,
+    -18.03513,
+    65.74138
+],
+  "geometry": {"coordinates":[-18.03513,65.74138],"type":"Point"}
+}

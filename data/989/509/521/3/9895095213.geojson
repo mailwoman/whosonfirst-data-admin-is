@@ -1,0 +1,76 @@
+{
+  "id": 9895095213,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"-20.9671,64.08533,-20.9671,64.08533",
+    "geom:latitude":64.08533,
+    "geom:longitude":-20.9671,
+    "iso:country":"IS",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 3426217 (Gr\u00edmsnes- og Grafningshreppur): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/3426217"
+        },
+        {
+            "citation":"GeoNames division 3426217 (Gr\u00edmsnes- og Grafningshreppur): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/3426217"
+        },
+        {
+            "citation":"GeoNames division 3426217 (Gr\u00edmsnes- og Grafningshreppur): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3426217"
+        },
+        {
+            "citation":"GeoNames division 3426217 (Gr\u00edmsnes- og Grafningshreppur): a level 2 division under GeoNames division 3337406 (Su\u00f0urland).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/3426217"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Gr\u00edmsnes- og Grafningshreppur"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633249,
+        85672519,
+        102191581
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":3426217
+    },
+    "wof:country":"IS",
+    "wof:geomhash":"309322668902a4456aaf4c579887bf47",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633249,
+            "localadmin_id":9895095213,
+            "region_id":85672519
+        }
+    ],
+    "wof:id":9895095213,
+    "wof:lastmodified":1795896566,
+    "wof:name":"Gr\u00edmsnes- og Grafningshreppur",
+    "wof:parent_id":85672519,
+    "wof:placetype":"localadmin",
+    "wof:repo":"whosonfirst-data-admin-is",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    -20.9671,
+    64.08533,
+    -20.9671,
+    64.08533
+],
+  "geometry": {"coordinates":[-20.9671,64.08533],"type":"Point"}
+}
