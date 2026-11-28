@@ -1,0 +1,76 @@
+{
+  "id": 9895095200,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"-19.44566,65.50018,-19.44566,65.50018",
+    "geom:latitude":65.50018,
+    "geom:longitude":-19.44566,
+    "iso:country":"IS",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 3345263 (Sveitarf\u00e9lagi\u00f0 Skagafj\u00f6r\u00f0ur): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/3345263"
+        },
+        {
+            "citation":"GeoNames division 3345263 (Sveitarf\u00e9lagi\u00f0 Skagafj\u00f6r\u00f0ur): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/3345263"
+        },
+        {
+            "citation":"GeoNames division 3345263 (Sveitarf\u00e9lagi\u00f0 Skagafj\u00f6r\u00f0ur): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3345263"
+        },
+        {
+            "citation":"GeoNames division 3345263 (Sveitarf\u00e9lagi\u00f0 Skagafj\u00f6r\u00f0ur): a level 2 division under GeoNames division 3337403 (Nor\u00f0urland Vestra).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/3345263"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Sveitarf\u00e9lagi\u00f0 Skagafj\u00f6r\u00f0ur"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633249,
+        85672507,
+        102191581
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":3345263
+    },
+    "wof:country":"IS",
+    "wof:geomhash":"2c8c718df2eb6878830f8441fea5e12e",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633249,
+            "localadmin_id":9895095200,
+            "region_id":85672507
+        }
+    ],
+    "wof:id":9895095200,
+    "wof:lastmodified":1795896566,
+    "wof:name":"Sveitarf\u00e9lagi\u00f0 Skagafj\u00f6r\u00f0ur",
+    "wof:parent_id":85672507,
+    "wof:placetype":"localadmin",
+    "wof:repo":"whosonfirst-data-admin-is",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    -19.44566,
+    65.50018,
+    -19.44566,
+    65.50018
+],
+  "geometry": {"coordinates":[-19.44566,65.50018],"type":"Point"}
+}

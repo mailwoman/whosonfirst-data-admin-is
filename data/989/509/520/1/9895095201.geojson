@@ -1,0 +1,77 @@
+{
+  "id": 9895095201,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"-17.59927,65.37229,-17.59927,65.37229",
+    "geom:latitude":65.37229,
+    "geom:longitude":-17.59927,
+    "gn:population":1323,
+    "iso:country":"IS",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 3345266 (\u00deingeyjarsveit): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/3345266"
+        },
+        {
+            "citation":"GeoNames division 3345266 (\u00deingeyjarsveit): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/3345266"
+        },
+        {
+            "citation":"GeoNames division 3345266 (\u00deingeyjarsveit): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3345266"
+        },
+        {
+            "citation":"GeoNames division 3345266 (\u00deingeyjarsveit): a level 2 division under GeoNames division 3337404 (Nor\u00f0urland Eystra).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/3345266"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "\u00deingeyjarsveit"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633249,
+        85672511,
+        102191581
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":3345266
+    },
+    "wof:country":"IS",
+    "wof:geomhash":"14d320fd96bd348f1c50ef4cb163001c",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633249,
+            "localadmin_id":9895095201,
+            "region_id":85672511
+        }
+    ],
+    "wof:id":9895095201,
+    "wof:lastmodified":1795896566,
+    "wof:name":"\u00deingeyjarsveit",
+    "wof:parent_id":85672511,
+    "wof:placetype":"localadmin",
+    "wof:repo":"whosonfirst-data-admin-is",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    -17.59927,
+    65.37229,
+    -17.59927,
+    65.37229
+],
+  "geometry": {"coordinates":[-17.59927,65.37229],"type":"Point"}
+}

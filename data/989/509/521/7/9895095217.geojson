@@ -1,0 +1,76 @@
+{
+  "id": 9895095217,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"-18.7822,66.05962,-18.7822,66.05962",
+    "geom:latitude":66.05962,
+    "geom:longitude":-18.7822,
+    "iso:country":"IS",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 9192468 (Fjallabygg\u00f0): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/9192468"
+        },
+        {
+            "citation":"GeoNames division 9192468 (Fjallabygg\u00f0): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/9192468"
+        },
+        {
+            "citation":"GeoNames division 9192468 (Fjallabygg\u00f0): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/9192468"
+        },
+        {
+            "citation":"GeoNames division 9192468 (Fjallabygg\u00f0): a level 2 division under GeoNames division 3337404 (Nor\u00f0urland Eystra).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9192468"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Fjallabygg\u00f0"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633249,
+        85672511,
+        102191581
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":9192468
+    },
+    "wof:country":"IS",
+    "wof:geomhash":"481e9438f47c66eeb49d6f121936dba9",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633249,
+            "localadmin_id":9895095217,
+            "region_id":85672511
+        }
+    ],
+    "wof:id":9895095217,
+    "wof:lastmodified":1795896566,
+    "wof:name":"Fjallabygg\u00f0",
+    "wof:parent_id":85672511,
+    "wof:placetype":"localadmin",
+    "wof:repo":"whosonfirst-data-admin-is",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    -18.7822,
+    66.05962,
+    -18.7822,
+    66.05962
+],
+  "geometry": {"coordinates":[-18.7822,66.05962],"type":"Point"}
+}

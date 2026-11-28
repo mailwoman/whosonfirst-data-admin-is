@@ -1,0 +1,76 @@
+{
+  "id": 9895095208,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"-21.49919,64.30644,-21.49919,64.30644",
+    "geom:latitude":64.30644,
+    "geom:longitude":-21.49919,
+    "iso:country":"IS",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 3415359 (Kj\u00f3sarhreppur): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/3415359"
+        },
+        {
+            "citation":"GeoNames division 3415359 (Kj\u00f3sarhreppur): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/3415359"
+        },
+        {
+            "citation":"GeoNames division 3415359 (Kj\u00f3sarhreppur): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3415359"
+        },
+        {
+            "citation":"GeoNames division 3415359 (Kj\u00f3sarhreppur): a level 2 division under GeoNames division 3426182 (H\u00f6fu\u00f0borgarsv\u00e6\u00f0i).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/3415359"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Kj\u00f3sarhreppur"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633249,
+        85672525,
+        102191581
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":3415359
+    },
+    "wof:country":"IS",
+    "wof:geomhash":"2805e3114fa35b2239366aa83092373d",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633249,
+            "localadmin_id":9895095208,
+            "region_id":85672525
+        }
+    ],
+    "wof:id":9895095208,
+    "wof:lastmodified":1795896566,
+    "wof:name":"Kj\u00f3sarhreppur",
+    "wof:parent_id":85672525,
+    "wof:placetype":"localadmin",
+    "wof:repo":"whosonfirst-data-admin-is",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    -21.49919,
+    64.30644,
+    -21.49919,
+    64.30644
+],
+  "geometry": {"coordinates":[-21.49919,64.30644],"type":"Point"}
+}

@@ -1,0 +1,76 @@
+{
+  "id": 9895095219,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"-21.61086,64.44265,-21.61086,64.44265",
+    "geom:latitude":64.44265,
+    "geom:longitude":-21.61086,
+    "iso:country":"IS",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 9192471 (Hvalfjar\u00f0arsveit): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/9192471"
+        },
+        {
+            "citation":"GeoNames division 9192471 (Hvalfjar\u00f0arsveit): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/9192471"
+        },
+        {
+            "citation":"GeoNames division 9192471 (Hvalfjar\u00f0arsveit): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/9192471"
+        },
+        {
+            "citation":"GeoNames division 9192471 (Hvalfjar\u00f0arsveit): a level 2 division under GeoNames division 3426184 (Vesturland).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9192471"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Hvalfjar\u00f0arsveit"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633249,
+        85672529,
+        102191581
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":9192471
+    },
+    "wof:country":"IS",
+    "wof:geomhash":"88984819a6107319153bc5998a2d613d",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633249,
+            "localadmin_id":9895095219,
+            "region_id":85672529
+        }
+    ],
+    "wof:id":9895095219,
+    "wof:lastmodified":1795896566,
+    "wof:name":"Hvalfjar\u00f0arsveit",
+    "wof:parent_id":85672529,
+    "wof:placetype":"localadmin",
+    "wof:repo":"whosonfirst-data-admin-is",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    -21.61086,
+    64.44265,
+    -21.61086,
+    64.44265
+],
+  "geometry": {"coordinates":[-21.61086,64.44265],"type":"Point"}
+}

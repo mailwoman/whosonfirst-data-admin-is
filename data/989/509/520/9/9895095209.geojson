@@ -1,0 +1,76 @@
+{
+  "id": 9895095209,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"-21.56667,65.78333,-21.56667,65.78333",
+    "geom:latitude":65.78333,
+    "geom:longitude":-21.56667,
+    "iso:country":"IS",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 3415588 (Kaldrananeshreppur): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/3415588"
+        },
+        {
+            "citation":"GeoNames division 3415588 (Kaldrananeshreppur): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/3415588"
+        },
+        {
+            "citation":"GeoNames division 3415588 (Kaldrananeshreppur): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3415588"
+        },
+        {
+            "citation":"GeoNames division 3415588 (Kaldrananeshreppur): a level 2 division under GeoNames division 3426185 (Vestfir\u00f0ir).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/3415588"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Kaldrananeshreppur"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633249,
+        85672497,
+        102191581
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":3415588
+    },
+    "wof:country":"IS",
+    "wof:geomhash":"d7712ed04dcf99abbbac7dd295dccabe",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633249,
+            "localadmin_id":9895095209,
+            "region_id":85672497
+        }
+    ],
+    "wof:id":9895095209,
+    "wof:lastmodified":1795896566,
+    "wof:name":"Kaldrananeshreppur",
+    "wof:parent_id":85672497,
+    "wof:placetype":"localadmin",
+    "wof:repo":"whosonfirst-data-admin-is",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    -21.56667,
+    65.78333,
+    -21.56667,
+    65.78333
+],
+  "geometry": {"coordinates":[-21.56667,65.78333],"type":"Point"}
+}

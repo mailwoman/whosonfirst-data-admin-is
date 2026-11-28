@@ -1,0 +1,76 @@
+{
+  "id": 9895095199,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"-15.2568,64.85275,-15.2568,64.85275",
+    "geom:latitude":64.85275,
+    "geom:longitude":-15.2568,
+    "iso:country":"IS",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 2631712 (Flj\u00f3tsdalshreppur): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/2631712"
+        },
+        {
+            "citation":"GeoNames division 2631712 (Flj\u00f3tsdalshreppur): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/2631712"
+        },
+        {
+            "citation":"GeoNames division 2631712 (Flj\u00f3tsdalshreppur): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2631712"
+        },
+        {
+            "citation":"GeoNames division 2631712 (Flj\u00f3tsdalshreppur): a level 2 division under GeoNames division 3337405 (Austurland).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/2631712"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Flj\u00f3tsdalshreppur"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633249,
+        85672501,
+        102191581
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":2631712
+    },
+    "wof:country":"IS",
+    "wof:geomhash":"ef7860461f0fe1ed00d7d96f3af007ea",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633249,
+            "localadmin_id":9895095199,
+            "region_id":85672501
+        }
+    ],
+    "wof:id":9895095199,
+    "wof:lastmodified":1795896566,
+    "wof:name":"Flj\u00f3tsdalshreppur",
+    "wof:parent_id":85672501,
+    "wof:placetype":"localadmin",
+    "wof:repo":"whosonfirst-data-admin-is",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    -15.2568,
+    64.85275,
+    -15.2568,
+    64.85275
+],
+  "geometry": {"coordinates":[-15.2568,64.85275],"type":"Point"}
+}

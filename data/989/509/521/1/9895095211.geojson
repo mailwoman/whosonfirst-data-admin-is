@@ -1,0 +1,76 @@
+{
+  "id": 9895095211,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"-20.59484,63.87589,-20.59484,63.87589",
+    "geom:latitude":63.87589,
+    "geom:longitude":-20.59484,
+    "iso:country":"IS",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 3418486 (\u00c1sahreppur): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/3418486"
+        },
+        {
+            "citation":"GeoNames division 3418486 (\u00c1sahreppur): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/3418486"
+        },
+        {
+            "citation":"GeoNames division 3418486 (\u00c1sahreppur): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3418486"
+        },
+        {
+            "citation":"GeoNames division 3418486 (\u00c1sahreppur): a level 2 division under GeoNames division 3337406 (Su\u00f0urland).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/3418486"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "\u00c1sahreppur"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633249,
+        85672519,
+        102191581
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":3418486
+    },
+    "wof:country":"IS",
+    "wof:geomhash":"f626b66166fee29dce3ea121f0f8c4dc",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633249,
+            "localadmin_id":9895095211,
+            "region_id":85672519
+        }
+    ],
+    "wof:id":9895095211,
+    "wof:lastmodified":1795896566,
+    "wof:name":"\u00c1sahreppur",
+    "wof:parent_id":85672519,
+    "wof:placetype":"localadmin",
+    "wof:repo":"whosonfirst-data-admin-is",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    -20.59484,
+    63.87589,
+    -20.59484,
+    63.87589
+],
+  "geometry": {"coordinates":[-20.59484,63.87589],"type":"Point"}
+}

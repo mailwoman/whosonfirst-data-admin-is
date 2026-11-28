@@ -1,0 +1,76 @@
+{
+  "id": 9895095210,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"-19.72237,64.40944,-19.72237,64.40944",
+    "geom:latitude":64.40944,
+    "geom:longitude":-19.72237,
+    "iso:country":"IS",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 3415916 (Hrunamannahreppur): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/3415916"
+        },
+        {
+            "citation":"GeoNames division 3415916 (Hrunamannahreppur): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/3415916"
+        },
+        {
+            "citation":"GeoNames division 3415916 (Hrunamannahreppur): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3415916"
+        },
+        {
+            "citation":"GeoNames division 3415916 (Hrunamannahreppur): a level 2 division under GeoNames division 3337406 (Su\u00f0urland).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/3415916"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Hrunamannahreppur"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633249,
+        85672519,
+        102191581
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":3415916
+    },
+    "wof:country":"IS",
+    "wof:geomhash":"da431747fcd1ab5de42092501a8a11a1",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633249,
+            "localadmin_id":9895095210,
+            "region_id":85672519
+        }
+    ],
+    "wof:id":9895095210,
+    "wof:lastmodified":1795896566,
+    "wof:name":"Hrunamannahreppur",
+    "wof:parent_id":85672519,
+    "wof:placetype":"localadmin",
+    "wof:repo":"whosonfirst-data-admin-is",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    -19.72237,
+    64.40944,
+    -19.72237,
+    64.40944
+],
+  "geometry": {"coordinates":[-19.72237,64.40944],"type":"Point"}
+}

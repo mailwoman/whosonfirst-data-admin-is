@@ -1,0 +1,76 @@
+{
+  "id": 9895095198,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"-18.14491,63.95948,-18.14491,63.95948",
+    "geom:latitude":63.95948,
+    "geom:longitude":-18.14491,
+    "iso:country":"IS",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 2627072 (Skaft\u00e1rhreppur): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/2627072"
+        },
+        {
+            "citation":"GeoNames division 2627072 (Skaft\u00e1rhreppur): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/2627072"
+        },
+        {
+            "citation":"GeoNames division 2627072 (Skaft\u00e1rhreppur): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2627072"
+        },
+        {
+            "citation":"GeoNames division 2627072 (Skaft\u00e1rhreppur): a level 2 division under GeoNames division 3337406 (Su\u00f0urland).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/2627072"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Skaft\u00e1rhreppur"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633249,
+        85672519,
+        102191581
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":2627072
+    },
+    "wof:country":"IS",
+    "wof:geomhash":"77e05fb8c67a360bd4573b4e9fdefd6e",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633249,
+            "localadmin_id":9895095198,
+            "region_id":85672519
+        }
+    ],
+    "wof:id":9895095198,
+    "wof:lastmodified":1795896566,
+    "wof:name":"Skaft\u00e1rhreppur",
+    "wof:parent_id":85672519,
+    "wof:placetype":"localadmin",
+    "wof:repo":"whosonfirst-data-admin-is",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    -18.14491,
+    63.95948,
+    -18.14491,
+    63.95948
+],
+  "geometry": {"coordinates":[-18.14491,63.95948],"type":"Point"}
+}

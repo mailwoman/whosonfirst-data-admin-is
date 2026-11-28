@@ -1,0 +1,77 @@
+{
+  "id": 9895095223,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"-14.52352,65.28664,-14.52352,65.28664",
+    "geom:latitude":65.28664,
+    "geom:longitude":-14.52352,
+    "gn:population":5020,
+    "iso:country":"IS",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 12504084 (M\u00fala\u00feing): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/12504084"
+        },
+        {
+            "citation":"GeoNames division 12504084 (M\u00fala\u00feing): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/12504084"
+        },
+        {
+            "citation":"GeoNames division 12504084 (M\u00fala\u00feing): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12504084"
+        },
+        {
+            "citation":"GeoNames division 12504084 (M\u00fala\u00feing): a level 2 division under GeoNames division 3337405 (Austurland).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12504084"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "M\u00fala\u00feing"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633249,
+        85672501,
+        102191581
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":12504084
+    },
+    "wof:country":"IS",
+    "wof:geomhash":"24a897c3acd7d54d173cf953a07a8718",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633249,
+            "localadmin_id":9895095223,
+            "region_id":85672501
+        }
+    ],
+    "wof:id":9895095223,
+    "wof:lastmodified":1795896566,
+    "wof:name":"M\u00fala\u00feing",
+    "wof:parent_id":85672501,
+    "wof:placetype":"localadmin",
+    "wof:repo":"whosonfirst-data-admin-is",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    -14.52352,
+    65.28664,
+    -14.52352,
+    65.28664
+],
+  "geometry": {"coordinates":[-14.52352,65.28664],"type":"Point"}
+}
