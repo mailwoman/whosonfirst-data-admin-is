@@ -9,6 +9,19 @@
     "geom:bbox":"-17.37283,65.991937,-16.996306,66.298852",
     "geom:latitude":66.114005,
     "geom:longitude":-17.147484,
+    "gn:admin1_code":"40",
+    "gn:admin2_code":"6611",
+    "gn:asciiname":"Tjoerneshreppur",
+    "gn:country_code":"IS",
+    "gn:dem":182,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":2625781,
+    "gn:latitude":66.11667,
+    "gn:longitude":-17.2,
+    "gn:modification_date":"2016-12-03",
+    "gn:name":"Tj\u00f6rneshreppur",
+    "gn:timezone":"Atlantic/Reykjavik",
     "iso:country":"IS",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
             "citation":"Landm\u00e6lingar \u00cdslands (National Land Survey of Iceland), INSPIRE Administrative Units (au) Iceland, the municipal boundaries of 2016, as geoBoundaries release ISL-ADM2-244011 reproduces them. Feature 244011B23966539039805. License: CC BY 4.0. The survey's catalog record 7CF6A33E-2588-42A8-A483-0B6F729B528A, read on 2026-11-29, states \"Attribution 4.0 International (CC BY 4.0)\".",
             "property":"geometry",
             "url":"https://gatt.lmi.is/geonetwork/srv/eng/catalog.search#/metadata/%7B7CF6A33E-2588-42A8-A483-0B6F729B528A%7D"
+        },
+        {
+            "citation":"GeoNames row 2625781: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2625781"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895095196,
-    "wof:lastmodified":1795925823,
+    "wof:lastmodified":1795932718,
     "wof:name":"Tj\u00f6rneshreppur",
     "wof:parent_id":85672511,
     "wof:placetype":"localadmin",

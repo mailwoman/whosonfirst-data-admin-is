@@ -9,7 +9,20 @@
     "geom:bbox":"-17.59927,65.37229,-17.59927,65.37229",
     "geom:latitude":65.37229,
     "geom:longitude":-17.59927,
+    "gn:admin1_code":"40",
+    "gn:admin2_code":"6612",
+    "gn:asciiname":"THingeyjarsveit",
+    "gn:country_code":"IS",
+    "gn:dem":814,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":3345266,
+    "gn:latitude":65.37229,
+    "gn:longitude":-17.59927,
+    "gn:modification_date":"2022-12-18",
+    "gn:name":"\u00deingeyjarsveit",
     "gn:population":1323,
+    "gn:timezone":"Atlantic/Reykjavik",
     "iso:country":"IS",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"GeoNames division 3345266 (\u00deingeyjarsveit): a level 2 division under GeoNames division 3337404 (Nor\u00f0urland Eystra).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/3345266"
+        },
+        {
+            "citation":"GeoNames row 3345266: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/3345266"
         }
     ],
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895095201,
-    "wof:lastmodified":1795896566,
+    "wof:lastmodified":1795932718,
     "wof:name":"\u00deingeyjarsveit",
     "wof:parent_id":85672511,
     "wof:placetype":"localadmin",

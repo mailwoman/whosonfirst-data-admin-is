@@ -9,6 +9,19 @@
     "geom:bbox":"-16.121747,64.43882,-14.698911,65.18221",
     "geom:latitude":64.841945,
     "geom:longitude":-15.280162,
+    "gn:admin1_code":"38",
+    "gn:admin2_code":"7505",
+    "gn:asciiname":"Fljotsdalshreppur",
+    "gn:country_code":"IS",
+    "gn:dem":642,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":2631712,
+    "gn:latitude":64.85275,
+    "gn:longitude":-15.2568,
+    "gn:modification_date":"2016-12-03",
+    "gn:name":"Flj\u00f3tsdalshreppur",
+    "gn:timezone":"Atlantic/Reykjavik",
     "iso:country":"IS",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
             "citation":"Landm\u00e6lingar \u00cdslands (National Land Survey of Iceland), INSPIRE Administrative Units (au) Iceland, the municipal boundaries of 2016, as geoBoundaries release ISL-ADM2-244011 reproduces them. Feature 244011B28727550371532. License: CC BY 4.0. The survey's catalog record 7CF6A33E-2588-42A8-A483-0B6F729B528A, read on 2026-11-29, states \"Attribution 4.0 International (CC BY 4.0)\".",
             "property":"geometry",
             "url":"https://gatt.lmi.is/geonetwork/srv/eng/catalog.search#/metadata/%7B7CF6A33E-2588-42A8-A483-0B6F729B528A%7D"
+        },
+        {
+            "citation":"GeoNames row 2631712: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2631712"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895095199,
-    "wof:lastmodified":1795925823,
+    "wof:lastmodified":1795932718,
     "wof:name":"Flj\u00f3tsdalshreppur",
     "wof:parent_id":85672501,
     "wof:placetype":"localadmin",

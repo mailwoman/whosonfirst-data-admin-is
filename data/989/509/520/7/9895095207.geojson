@@ -9,6 +9,19 @@
     "geom:bbox":"-23.183904,65.228903,-21.621333,65.770098",
     "geom:latitude":65.593014,
     "geom:longitude":-22.321468,
+    "gn:admin1_code":"44",
+    "gn:admin2_code":"4502",
+    "gn:asciiname":"Reykholahreppur",
+    "gn:country_code":"IS",
+    "gn:dem":139,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":3413878,
+    "gn:latitude":65.6099,
+    "gn:longitude":-22.33324,
+    "gn:modification_date":"2016-12-03",
+    "gn:name":"Reykh\u00f3lahreppur",
+    "gn:timezone":"Atlantic/Reykjavik",
     "iso:country":"IS",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
             "citation":"Landm\u00e6lingar \u00cdslands (National Land Survey of Iceland), INSPIRE Administrative Units (au) Iceland, the municipal boundaries of 2016, as geoBoundaries release ISL-ADM2-244011 reproduces them. Feature 244011B19971250001035. License: CC BY 4.0. The survey's catalog record 7CF6A33E-2588-42A8-A483-0B6F729B528A, read on 2026-11-29, states \"Attribution 4.0 International (CC BY 4.0)\".",
             "property":"geometry",
             "url":"https://gatt.lmi.is/geonetwork/srv/eng/catalog.search#/metadata/%7B7CF6A33E-2588-42A8-A483-0B6F729B528A%7D"
+        },
+        {
+            "citation":"GeoNames row 3413878: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3413878"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895095207,
-    "wof:lastmodified":1795925823,
+    "wof:lastmodified":1795932718,
     "wof:name":"Reykh\u00f3lahreppur",
     "wof:parent_id":85672497,
     "wof:placetype":"localadmin",
