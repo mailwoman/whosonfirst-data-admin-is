@@ -9,6 +9,19 @@
     "geom:bbox":"-22.65656,64.0166,-22.65656,64.0166",
     "geom:latitude":64.0166,
     "geom:longitude":-22.65656,
+    "gn:admin1_code":"43",
+    "gn:admin2_code":"2507",
+    "gn:asciiname":"Sudurnesjabaer",
+    "gn:country_code":"IS",
+    "gn:dem":32,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":12200082,
+    "gn:latitude":64.0166,
+    "gn:longitude":-22.65656,
+    "gn:modification_date":"2020-11-28",
+    "gn:name":"Su\u00f0urnesjab\u00e6r",
+    "gn:timezone":"Atlantic/Reykjavik",
     "iso:country":"IS",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 12200082 (Su\u00f0urnesjab\u00e6r): a level 2 division under GeoNames division 3426183 (Su\u00f0urnes).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12200082"
+        },
+        {
+            "citation":"GeoNames row 12200082: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/12200082"
         }
     ],
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895095221,
-    "wof:lastmodified":1795896566,
+    "wof:lastmodified":1795932718,
     "wof:name":"Su\u00f0urnesjab\u00e6r",
     "wof:parent_id":85672515,
     "wof:placetype":"localadmin",

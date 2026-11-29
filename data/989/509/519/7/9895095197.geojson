@@ -9,6 +9,19 @@
     "geom:bbox":"-18.093817,65.67235,-17.978049,65.801484",
     "geom:latitude":65.741072,
     "geom:longitude":-18.032657,
+    "gn:admin1_code":"40",
+    "gn:admin2_code":"6601",
+    "gn:asciiname":"Svalbardsstrandarhreppur",
+    "gn:country_code":"IS",
+    "gn:dem":394,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":2626312,
+    "gn:latitude":65.74138,
+    "gn:longitude":-18.03513,
+    "gn:modification_date":"2019-04-15",
+    "gn:name":"Svalbar\u00f0sstrandarhreppur",
+    "gn:timezone":"Atlantic/Reykjavik",
     "iso:country":"IS",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
             "citation":"Landm\u00e6lingar \u00cdslands (National Land Survey of Iceland), INSPIRE Administrative Units (au) Iceland, the municipal boundaries of 2016, as geoBoundaries release ISL-ADM2-244011 reproduces them. Feature 244011B70204278120324. License: CC BY 4.0. The survey's catalog record 7CF6A33E-2588-42A8-A483-0B6F729B528A, read on 2026-11-29, states \"Attribution 4.0 International (CC BY 4.0)\".",
             "property":"geometry",
             "url":"https://gatt.lmi.is/geonetwork/srv/eng/catalog.search#/metadata/%7B7CF6A33E-2588-42A8-A483-0B6F729B528A%7D"
+        },
+        {
+            "citation":"GeoNames row 2626312: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2626312"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895095197,
-    "wof:lastmodified":1795925823,
+    "wof:lastmodified":1795932718,
     "wof:name":"Svalbar\u00f0sstrandarhreppur",
     "wof:parent_id":85672511,
     "wof:placetype":"localadmin",

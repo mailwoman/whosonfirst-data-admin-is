@@ -9,6 +9,19 @@
     "geom:bbox":"-22.736603,65.346876,-21.282313,66.180356",
     "geom:latitude":65.769028,
     "geom:longitude":-21.986065,
+    "gn:admin1_code":"44",
+    "gn:admin2_code":"4911",
+    "gn:asciiname":"Strandabyggd",
+    "gn:country_code":"IS",
+    "gn:dem":380,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9192470,
+    "gn:latitude":65.77455,
+    "gn:longitude":-21.95725,
+    "gn:modification_date":"2016-12-03",
+    "gn:name":"Strandabygg\u00f0",
+    "gn:timezone":"Atlantic/Reykjavik",
     "iso:country":"IS",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
             "citation":"Landm\u00e6lingar \u00cdslands (National Land Survey of Iceland), INSPIRE Administrative Units (au) Iceland, the municipal boundaries of 2016, as geoBoundaries release ISL-ADM2-244011 reproduces them. Feature 244011B90835463390859. License: CC BY 4.0. The survey's catalog record 7CF6A33E-2588-42A8-A483-0B6F729B528A, read on 2026-11-29, states \"Attribution 4.0 International (CC BY 4.0)\".",
             "property":"geometry",
             "url":"https://gatt.lmi.is/geonetwork/srv/eng/catalog.search#/metadata/%7B7CF6A33E-2588-42A8-A483-0B6F729B528A%7D"
+        },
+        {
+            "citation":"GeoNames row 9192470: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/9192470"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895095218,
-    "wof:lastmodified":1795925823,
+    "wof:lastmodified":1795932718,
     "wof:name":"Strandabygg\u00f0",
     "wof:parent_id":85672497,
     "wof:placetype":"localadmin",

@@ -9,6 +9,19 @@
     "geom:bbox":"-20.709286,63.775126,-17.527449,64.787724",
     "geom:latitude":64.4272,
     "geom:longitude":-18.576155,
+    "gn:admin1_code":"42",
+    "gn:admin2_code":"8610",
+    "gn:asciiname":"Asahreppur",
+    "gn:country_code":"IS",
+    "gn:dem":17,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":3418486,
+    "gn:latitude":63.87589,
+    "gn:longitude":-20.59484,
+    "gn:modification_date":"2016-12-03",
+    "gn:name":"\u00c1sahreppur",
+    "gn:timezone":"Atlantic/Reykjavik",
     "iso:country":"IS",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
             "citation":"Landm\u00e6lingar \u00cdslands (National Land Survey of Iceland), INSPIRE Administrative Units (au) Iceland, the municipal boundaries of 2016, as geoBoundaries release ISL-ADM2-244011 reproduces them. Feature 244011B31453435550318. License: CC BY 4.0. The survey's catalog record 7CF6A33E-2588-42A8-A483-0B6F729B528A, read on 2026-11-29, states \"Attribution 4.0 International (CC BY 4.0)\".",
             "property":"geometry",
             "url":"https://gatt.lmi.is/geonetwork/srv/eng/catalog.search#/metadata/%7B7CF6A33E-2588-42A8-A483-0B6F729B528A%7D"
+        },
+        {
+            "citation":"GeoNames row 3418486: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3418486"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895095211,
-    "wof:lastmodified":1795925823,
+    "wof:lastmodified":1795932718,
     "wof:name":"\u00c1sahreppur",
     "wof:parent_id":85672519,
     "wof:placetype":"localadmin",

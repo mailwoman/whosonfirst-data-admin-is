@@ -9,6 +9,19 @@
     "geom:bbox":"-22.062981,64.298529,-21.063744,64.520643",
     "geom:latitude":64.416823,
     "geom:longitude":-21.665628,
+    "gn:admin1_code":"45",
+    "gn:admin2_code":"3511",
+    "gn:asciiname":"Hvalfjardarsveit",
+    "gn:country_code":"IS",
+    "gn:dem":177,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9192471,
+    "gn:latitude":64.44265,
+    "gn:longitude":-21.61086,
+    "gn:modification_date":"2016-12-03",
+    "gn:name":"Hvalfjar\u00f0arsveit",
+    "gn:timezone":"Atlantic/Reykjavik",
     "iso:country":"IS",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
             "citation":"Landm\u00e6lingar \u00cdslands (National Land Survey of Iceland), INSPIRE Administrative Units (au) Iceland, the municipal boundaries of 2016, as geoBoundaries release ISL-ADM2-244011 reproduces them. Feature 244011B64770191202242. License: CC BY 4.0. The survey's catalog record 7CF6A33E-2588-42A8-A483-0B6F729B528A, read on 2026-11-29, states \"Attribution 4.0 International (CC BY 4.0)\".",
             "property":"geometry",
             "url":"https://gatt.lmi.is/geonetwork/srv/eng/catalog.search#/metadata/%7B7CF6A33E-2588-42A8-A483-0B6F729B528A%7D"
+        },
+        {
+            "citation":"GeoNames row 9192471: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/9192471"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895095219,
-    "wof:lastmodified":1795925823,
+    "wof:lastmodified":1795932718,
     "wof:name":"Hvalfjar\u00f0arsveit",
     "wof:parent_id":85672529,
     "wof:placetype":"localadmin",
