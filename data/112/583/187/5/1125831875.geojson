@@ -18,6 +18,12 @@
     "lbl:longitude":-22.38333,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8736109289716: \"447ad7a6-f0dd-4336-a79c-7c23603bfae3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,6 +63,7 @@
     "wof:concordances":{
         "gn:id":3417899,
         "gp:id":980088,
+        "ovtr:id":"447ad7a6-f0dd-4336-a79c-7c23603bfae3",
         "qs_pg:id":1091216
     },
     "wof:country":"IS",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1125831875,
-    "wof:lastmodified":1566720490,
+    "wof:lastmodified":1796066469,
     "wof:name":"Brunnasta\u00ffir",
     "wof:parent_id":85672515,
     "wof:placetype":"locality",
